@@ -1,4 +1,4 @@
-# VEPO: Hyderabad reservoir early warning
+# VEPO: Hyderabad Reservoir Early Warning
 
 Forecast Hyderabad's reservoir storage **30, 60 and 90 days ahead**, warn when it is likely to fall below a safe level, and suggest what to do.
 

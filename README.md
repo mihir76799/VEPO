@@ -52,13 +52,13 @@ The median 7-day change is 0.31 TMC, so filling short gaps is usually safe. It c
 ## Safe-level rule (draft)
 | Signal | Storage below | Meaning |
 |---|---|---|
-| Watch | 13.5 TMC (45%) | Monitor water levels closely |
-| Warning | 9 TMC (30%) | Storage is depleting; act to conserve water |
-| Critical | 4.5 TMC (15%) | Storage is very low; urgent action is required |
+| Watch | 13.9 TMC (45% of usable) | Monitor water levels closely |
+| Warning | 9.6 TMC (30% of usable) | Storage is depleting; act to conserve water |
+| Critical | 5.2 TMC (15% of usable) | Storage is very low; urgent action is required |
+
+Usable storage = total storage minus dead storage (water below the outlet). The levels above are total storage, so they include 0.87 TMC of reported dead storage (not confirmed by an official document).
 
 Percentages are of full capacity, **including dead storage** (water below the outlet).
-
-**Limitation:** usable storage is not yet known, so warnings may come too late.
 
 ## Planned system
 ```
@@ -91,3 +91,15 @@ The chosen model beat the baseline on the validation year but not on the final t
 
 Note: news reports say Singur was capped and then drawn down for dam repairs, so the test period is not explained by weather alone.
 Source: https://telanganatoday.com/irrigation-department-begins-drawdown-of-singur-reservoir-for-repairs
+
+## Week 3: more data
+Safe levels are now 45%, 30% and 15% of usable storage, plus 0.87 TMC of reported dead storage (not confirmed by an official document).
+
+Added upstream rain (Bidar, Udgir, Latur) compared with the 1991-2020 normal.
+
+| Final test MAE (TMC) | 30 days | 60 days | 90 days |
+|---|---|---|---|
+| Same as today | 1.16 | 2.23 | 3.24 |
+| Model chosen on validation | 5.02 | 11.21 | 16.52 |
+
+The model is not ready for real warnings.

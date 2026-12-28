@@ -2,7 +2,7 @@
 
 Forecast Hyderabad's reservoir storage **30, 60 and 90 days ahead**, warn when it is likely to fall below a safe level, and suggest what to do.
 
-**Status:** Week 1 (data, cleaning, exploration). The forecasting model and automatic warnings are **not built yet**.
+**Status:** first models built; warnings not automated yet**.
 
 ## Who needs this
 Water supply planners such as HMWSSB (Hyderabad's water board). An early forecast gives them time to run awareness drives, change the supply schedule, draw from other sources or plan tankers before storage runs very low.
@@ -78,3 +78,16 @@ The split is by time, not random, so the model cannot learn from the future (dat
 
 ## Next
 Simple baselines, features, and a first forecasting model, judged by mean absolute error against the baselines.
+## First results (Week 2)
+Mean absolute error in TMC. Final test: 25 Sep 2025 to 30 Nov 2026.
+
+| Forecast ahead | 30 days | 60 days | 90 days |
+|---|---|---|---|
+| Same as today (baseline) | 1.16 | 2.23 | 3.24 |
+| Linear model chosen on validation year | 5.02 | 10.95 | 16.08 |
+| Linear model without today's storage | 1.49 | 3.28 | 5.00 |
+
+The chosen model beat the baseline on the validation year but not on the final test.
+
+Note: news reports say Singur was capped and then drawn down for dam repairs, so the test period is not explained by weather alone.
+Source: https://telanganatoday.com/irrigation-department-begins-drawdown-of-singur-reservoir-for-repairs
